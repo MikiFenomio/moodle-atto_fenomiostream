@@ -1,0 +1,10 @@
+{
+    "name": "moodle-atto_fenomiostream-button",
+    "builds": {
+        "moodle-atto_fenomiostream-button": {
+            "jsfiles": [
+                "js/button.js"
+            ]
+        }
+    }
+}
